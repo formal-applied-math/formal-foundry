@@ -32,6 +32,14 @@
         "cal-bk-318__blackForm_lower_bound_of_dpl_ge"
       ]
     },
+    "d2a3f2de6ac7bd7bc8a49c92c6efc6a9b2a349413aed3f314900d4f8adc58dd1": {
+      "seen": 1,
+      "state": "⊢ MathFin.mertonObjective 2 3 1 1 1 = 1",
+      "tactic": " norm_num [mertonObjective]",
+      "targets": [
+        "cal-bk-72"
+      ]
+    },
     "fb6d6b392a76e2ba4a9e3d84da4d5440d0486166e6f1d9b795edbd2a0117124b": {
       "seen": 1,
       "state": "γ σ π : ℝ\n⊢ (logBarrierObj Finset.univ (fun x x_1 => γ * σ ^ 2) 0 fun x => π) = γ * σ ^ 2 / 2 * π ^ 2",

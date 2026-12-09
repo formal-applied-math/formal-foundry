@@ -1,0 +1,1 @@
+in-image build/regen failed rc=1 (domains/mathfin/regen.sh: build / shake / lint / regen / ledger / index + ratchet) — what failed: error: MathFin/AxiomAuditGen.lean:4526:14: Unknown constant `MathFin.merton_myopic_fraction` | error: MathFin/AxiomAuditGen.lean:4525:0: ❌️ Docstring on `#guard_msgs` does not match generated message: | error: build failed

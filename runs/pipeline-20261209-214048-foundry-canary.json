@@ -1,0 +1,64 @@
+{
+  "target": "foundry-canary",
+  "engine": "claude",
+  "model": "claude-sonnet-5-5",
+  "rc": 0,
+  "duration_s": 28.6,
+  "secret_leak": 0,
+  "identical_to_stub": false,
+  "captured_bytes": 160,
+  "transcript": "/home/runner/work/formal-foundry/formal-foundry/runs/pipeline-20261209-214048-foundry-canary.transcript.jsonl",
+  "launcher_log": "/home/runner/work/formal-foundry/formal-foundry/runs/pipeline-20261209-214048-foundry-canary.launcher.log",
+  "mcp_servers": {
+    "lean-lsp": "connected"
+  },
+  "tool_calls": 4,
+  "lean_tool_calls": 1,
+  "result": {
+    "subtype": "success",
+    "is_error": false,
+    "num_turns": 5,
+    "duration_ms": 6636,
+    "total_cost_usd": 0.36842470000000005,
+    "usage": {
+      "input_tokens": 8,
+      "cache_creation_input_tokens": 82810,
+      "cache_read_input_tokens": 295887,
+      "output_tokens": 758,
+      "output_tokens_details": {
+        "thinking_tokens": 61
+      },
+      "server_tool_use": {
+        "web_search_requests": 0,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "cache_creation": {
+        "ephemeral_1h_input_tokens": 82810,
+        "ephemeral_5m_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "iterations": [
+        {
+          "input_tokens": 2,
+          "output_tokens": 176,
+          "cache_read_input_tokens": 94527,
+          "cache_creation_input_tokens": 1236,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 1236
+          },
+          "type": "message"
+        }
+      ],
+      "speed": "standard",
+      "fallback_credit": null
+    }
+  },
+  "turns": 5,
+  "cost_usd": 0.36842470000000005,
+  "tokens": 766,
+  "last_text": "I replaced the `sorry` in `MathFin/_Autoform_foundry_canary.lean` with the term `Nat.add_comm a b`, so the proof is now `:= Nat.add_comm a b` with no `by`. The statement, name and binders are unchanged.\n\nI haven't compiled it. The `lean_diagnostic_messages` call failed with \"not found in any Lean project\", so I have no compiler output either way. `Nat.add_comm` is a core lemma whose type is exactly this statement, so I expect it to compile.",
+  "canary_ok": true,
+  "canary_reason": ""
+}

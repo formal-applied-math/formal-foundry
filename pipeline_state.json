@@ -45,9 +45,9 @@
       "tokens": 0
     }
   ],
-  "last_tick_epoch": 1794782847,
-  "month": "2026-11",
-  "tokens_spent_this_month": 40216,
+  "last_tick_epoch": 1796853386,
+  "month": "2026-12",
+  "tokens_spent_this_month": 5157,
   "voided": [
     {
       "epoch": 1787144348,
@@ -188,6 +188,13 @@
       "outcome": "fail_assembly",
       "tokens": 2819,
       "voided": "voided by hand 2026-11-15: the refusal was the foundry's, not the proof's. The draft's target was taken to be its first theorem (a helper), and the entry kept opens its shaken module no longer supports. Stub retired for a redraft on the fixed code."
+    },
+    {
+      "epoch": 1796853386,
+      "id": "cal-bk-72",
+      "outcome": "fail_assembly",
+      "tokens": 5157,
+      "voided": "released after the library refused the assembly (1, reprove, 2026-12-09): in-image build/regen failed rc=1 (domains/mathfin/regen.sh: build / shake / lint / regen / ledger / index + ratchet) \u2014 what failed: error: MathFin/AxiomAuditGen.lean:4526:14: Unknown constant `MathFin.merton_myopic_fraction` | error: MathFin/AxiomAuditGen.lean:4525:0: \u274c\ufe0f Docstring on `#guard_msgs` does not match generated message: | error: build failed"
     }
   ]
 }
