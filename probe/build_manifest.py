@@ -195,7 +195,7 @@ def main() -> int:
         if entry is not None:
             target["benchmark_entry"] = entry
         targets.append(target)
-        print(f"ok  {fname}  ({decl.group(1)})")
+        print(f"ok  {fname}  ({name})")
 
     if quarantined:
         # Loud, and every other target stays live. A quarantined stub is fixed or
